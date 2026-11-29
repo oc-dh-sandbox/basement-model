@@ -133,3 +133,6 @@ canvas.ruler-picking{cursor:crosshair}
 #av-crossings{max-height:320px;overflow:auto;font-size:12px}
 #pane-av-ent .studio-card p{margin-bottom:0}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+/* Trim takeoff pane (0.2.73) */
+.trim-table{width:100%;border-collapse:collapse;font-size:13px}.trim-table th,.trim-table td{border-bottom:1px solid #ddd6c6;padding:4px 6px;text-align:left;vertical-align:top}.trim-table small{color:#6c665a}.trim-omitted td{color:#9b3d3d}.trim-selected td{background:#fbe3b8}.trim-cut-svg{display:block;margin:6px 0 14px;max-width:100%;height:auto;font-family:system-ui,sans-serif}
